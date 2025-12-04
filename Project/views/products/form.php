@@ -9,16 +9,30 @@
     <input type="number" name="stock" value="<?= $data['stock'] ?? '' ?>" required><br><br>
     <label>Kategori:</label><br>
     <select name="category_id">
-        <?php foreach ($categories as $c): ?>
-            <option value="<?= $c['id'] ?>" <?= (isset($data) && $data['category_id'] == $c['id']) ? 'selected' : '' ?>>
+        <?php 
+        // Dapatkan ID kategori yang sedang diedit, default 0 jika aksi Tambah
+        $selected_category_id = $data['category_id'] ?? 0;
+        foreach ($categories as $c): 
+        ?>
+            <option 
+                value="<?= $c['id'] ?>" 
+                <?= ($selected_category_id == $c['id']) ? 'selected' : '' ?>
+            >
                 <?= $c['name'] ?>
             </option>
         <?php endforeach; ?>
     </select><br><br>
     <label>Supplier:</label><br>
     <select name="supplier_id">
-        <?php foreach ($suppliers as $s): ?>
-            <option value="<?= $s['id'] ?>" <?= (isset($data) && $data['supplier_id'] == $s['id']) ? 'selected' : '' ?>>
+        <?php 
+        // Dapatkan ID supplier yang sedang diedit, default 0 jika aksi Tambah
+        $selected_supplier_id = $data['supplier_id'] ?? 0;
+        foreach ($suppliers as $s): 
+        ?>
+            <option 
+                value="<?= $s['id'] ?>" 
+                <?= ($selected_supplier_id == $s['id']) ? 'selected' : '' ?>
+            >
                 <?= $s['company_name'] ?>
             </option>
         <?php endforeach; ?>
