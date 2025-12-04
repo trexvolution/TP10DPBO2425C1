@@ -1,3 +1,7 @@
+# Janji
+
+Saya Nur Abdillah Ifhamuddin dengan NIM 2408515 mengerjakan Tugas Praktikum 10 dalam Mata Kuliah Desain Pemrograman Berorientasi Objek. Untuk keberkahan-Nya maka saya tidak melakukan kecurangan seperti yang telah di spesifikasikan. Aamiin.
+
 # Penjelasan Aplikasi Manajemen Gudang (PHP MVVM)
 
 Aplikasi ini dirancang menggunakan arsitektur MVVM (Model-View-ViewModel) murni dalam PHP Native untuk memisahkan logika bisnis, data, dan presentasi.
